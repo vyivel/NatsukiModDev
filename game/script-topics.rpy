@@ -4554,7 +4554,7 @@ label talk_integrity:
     n 1fllpu "I'm not saying you should just ignore everyone else,{w=0.1} or never consider other points of view."
     n 3fnmpo "That's just being ignorant."
     n 1knmaj "But...{w=0.3} don't just let other people's opinions or conceptions completely overwrite your own,{w=0.1} 'kay?"
-    n 4fnmbo "At least not without a fight,{w=0.1} at least."
+    n 4fnmbo "Not without a fight,{w=0.1} at least."
     n 1fnmpu "{i}You{/i} are your own master,{w=0.1} [player] -{w=0.1} you have your own opinions,{w=0.1} your own values:{w=0.1} and that's super important!"
     n 1fcsbg "I mean,{w=0.1} look at me!"
     n 1fllaj "So what if someone says what I'm into sucks?{w=0.2} Or if I should be following something more popular?"
