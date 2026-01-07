@@ -3016,6 +3016,8 @@ label greeting_glasses_eyetest:
         n 3fchbgl "Welcome back,{w=0.2} you [chosen_tease]!{w=0.75}{nw}"
         extend 3nchgnl " Now start talking already!"
 
+    return
+
 # Natsuki the night-surfer!
 init 5 python:
     registerTopic(
