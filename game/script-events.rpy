@@ -2996,7 +2996,7 @@ label event_internet_connection:
 
     if Natsuki.isEnamored(higher=True):
         n 2csraj "You haven't been messing around with the internet connection or something,{w=0.5}{nw}"
-        extend 2csqpo " have you [player]?"
+        extend 2csqpo " have you, [player]?"
 
     else:
         n 2fsqfl "You better not have been messing around with the internet connection or something on purpose,{w=0.5}{nw}"
